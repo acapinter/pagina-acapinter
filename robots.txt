@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://acapinter.com/sitemap.xml
+
+# Disallow specific files
+Disallow: /.git/
+Disallow: /README.md
+Disallow: /netlify.toml
+
+# Allow important resources
+Allow: /styles.css
+Allow: /script.js
+Allow: /*.jpg
+Allow: /*.png
+Allow: /*.webp
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
